@@ -1,5 +1,5 @@
 Gizlilik Politikası
-Son Güncelleme: [Bugünün Tarihi]
+Son Güncelleme: 11.12.2025
 
 "Çocuk Videoları - İnternetsiz" ("Uygulama") olarak, kullanıcılarımızın ve özellikle çocukların gizliliğine büyük önem veriyoruz. Bu Gizlilik Politikası, uygulamamızı kullandığınızda hangi bilgilerin işlendiğini ve gizliliğinizin nasıl korunduğunu açıklar.
 
